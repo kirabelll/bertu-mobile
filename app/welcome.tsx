@@ -104,6 +104,15 @@ export default function WelcomeScreen() {
               </Text>
             </TouchableOpacity>
           </Link>
+
+          {/* Tailwind Test Link */}
+          <Link href="/tailwind-test" asChild>
+            <TouchableOpacity className="py-2 px-6 active:opacity-70">
+              <Text className="text-white/50 text-center font-medium text-sm">
+                🧪 Test Tailwind CSS
+              </Text>
+            </TouchableOpacity>
+          </Link>
         </Animated.View>
 
         {/* Footer */}
